@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Özbar Turizm | İzmir tur, transfer ve servis rezervasyonu</title>
+<meta name="description" content="Bornova İzmir merkezli Özbar Turizm: personel ve öğrenci servisi, turizm taşımacılığı, yurt içi ve yurt dışı turlar. Online rezervasyon talebi.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Özbar Turizm","url":"https://ozbarturizm.com.tr/","telephone":"+905549946321","address":{"@type":"PostalAddress","streetAddress":"İnönü Mah. 759 Sok. No:7","addressLocality":"Bornova","addressRegion":"İzmir","addressCountry":"TR"}}</script>
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--card:#fff;--ink:#17222e;--blue:#0a4d96;--brown:#7b4a22;--yellow:#ffc400;--line:#cdd7e0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101820;--card:#1a2531;--ink:#eef3f7;--line:#344556}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Overpass,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:70px}
+a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:4px solid var(--yellow);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:10px 5%;gap:8px}
+header b{font-size:1.4rem;font-weight:900}
+nav{display:flex;gap:16px;font-weight:600;overflow-x:auto}
+nav a{text-decoration:none;white-space:nowrap}
+.hero{background:var(--blue);color:#fff;padding:40px 5%;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px;align-items:start}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;font-weight:900;margin-bottom:16px}
+h2{font-size:1.9rem;font-weight:900;margin-bottom:18px}
+form{background:var(--card);color:var(--ink);border-radius:14px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form h2,.full{grid-column:1/-1;margin:0}
+label{font-weight:600;font-size:.9rem;min-width:0}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=checkbox]{width:auto;margin-right:8px}
+.btn{display:inline-block;font:inherit;font-weight:900;border:0;border-radius:8px;padding:12px 18px;background:var(--yellow);color:#17222e;cursor:pointer;text-decoration:none;text-align:center}
+.wa{background:#0b7a43;color:#fff}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+section{padding:48px 5%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.box{background:var(--card);border-top:5px solid var(--blue);padding:18px;border-radius:6px}
+.sign{font:inherit;text-align:left;background:var(--brown);color:#fff;border:3px solid #fff;outline:3px solid var(--brown);border-radius:8px;padding:16px;cursor:pointer}
+.sign strong{display:block;font-size:1.3rem}
+.road{height:26px;background:#252c33 repeating-linear-gradient(90deg,var(--yellow) 0 36px,transparent 36px 64px) center/100% 4px no-repeat}
+ol li{margin-bottom:8px}
+details{background:var(--card);padding:14px;border-radius:6px;margin-bottom:8px}
+summary{font-weight:600;cursor:pointer}
+footer{background:#17222e;color:#fff;padding:32px 5%}
+.bar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:var(--card);z-index:6}
+</style>
+</head>
+<body>
+<header>
+<b>Özbar Turizm</b>
+<nav><a href="#rezervasyon">Rezervasyon</a><a href="#hizmetler">Hizmetler</a><a href="#turlar">Turlar</a><a href="#araclar">Araçlar</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+</header>
+
+<div class="hero" id="rezervasyon">
+<div>
+<h1>İzmir’den yola birlikte çıkalım</h1>
+<p>Personel ve öğrenci servisi, transfer, yurt içi ve yurt dışı turlar. Formu doldurun, talebiniz WhatsApp’tan bize ulaşsın.</p>
+<p style="margin-top:20px"><a class="btn" href="tel:+905549946321">Hemen ara: 0554 994 63 21</a></p>
+</div>
+<form id="f">
+<h2>Rezervasyon talebi</h2>
+<label class="full">Hizmet<select id="hizmet"><option>Turizm transferi</option><option>Havalimanı transferi</option><option>Yurt içi tur</option><option>Yurt dışı tur</option><option>Personel servisi</option><option>Öğrenci servisi</option><option>Toplu organizasyon</option><option>Uçak bileti</option></select></label>
+<label>Nereden<input id="nereden" required></label>
+<label>Nereye<input id="nereye" required></label>
+<label>Gidiş tarihi<input type="date" id="tarih" required></label>
+<label>Saat<input type="time" id="saat" required></label>
+<label>Dönüş (isteğe bağlı)<input type="date" id="donus"></label>
+<label>Kişi sayısı<input type="number" id="kisi" min="1" max="500" value="4" required></label>
+<p class="full" id="oneri" aria-live="polite"></p>
+<label>Ad soyad<input id="ad" autocomplete="name" required></label>
+<label>Telefon<input type="tel" id="tel" autocomplete="tel" pattern="[0-9 +()]{10,18}" placeholder="05xx xxx xx xx" required></label>
+<label class="full">Not<textarea id="not" rows="2" placeholder="Bagaj, durak, çocuk koltuğu..."></textarea></label>
+<label class="full"><input type="checkbox" required>Bilgilerimin rezervasyon için Özbar Turizm’e iletilmesini kabul ediyorum.</label>
+<button class="btn wa full">WhatsApp ile gönder</button>
+<button type="button" class="btn full" id="mail">E-posta ile gönder</button>
+<p class="full" id="sonuc" role="status"></p>
+</form>
+</div>
+<div class="road"></div>
+
+<section id="hizmetler">
+<h2>Hizmetlerimiz</h2>
+<div class="grid">
+<div class="box"><h3>Personel taşımacılığı</h3><p>Firmanızın vardiya saatlerine göre planlanan düzenli servis.</p></div>
+<div class="box"><h3>Öğrenci taşımacılığı</h3><p>Şirket bünyesinde sözleşmeli, eğitimli sürücülerle okul servisi.</p></div>
+<div class="box"><h3>Turizm taşımacılığı</h3><p>Trafik stresi olmadan, konforlu ve klimalı araçlarla yolculuk.</p></div>
+<div class="box"><h3>Yurt içi ve yurt dışı turlar</h3><p>Grubunuza uygun rota ve program.</p></div>
+<div class="box"><h3>Uçak bileti</h3><p>Tekil ve grup biletlerinde destek.</p></div>
+<div class="box"><h3>Toplu organizasyon</h3><p>Toplantı, seminer, düğün ve özel günler için ulaşım.</p></div>
+</div>
+</section>
+
+<section id="turlar">
+<h2>Nereye gidelim?</h2>
+<p style="margin-bottom:18px">Bir rotaya dokunun, forma eklensin. Tarih ve fiyatı birlikte netleştirelim.</p>
+<div class="grid" id="rotalar"></div>
+</section>
+<div class="road"></div>
+
+<section id="araclar">
+<h2>Grubunuza uygun araç</h2>
+<div class="grid">
+<div class="box"><h3>VIP araç</h3><p>1–8 kişi. Transfer ve iş seyahati.</p></div>
+<div class="box"><h3>Minibüs</h3><p>9–19 kişi. Servis ve günübirlik gezi.</p></div>
+<div class="box"><h3>Midibüs</h3><p>20–31 kişi. Okul ve firma grupları.</p></div>
+<div class="box"><h3>Otobüs</h3><p>32 kişi ve üzeri. Turlar ve organizasyonlar.</p></div>
+</div>
+</section>
+
+<section id="hakkimizda">
+<h2>Hakkımızda</h2>
+<p style="max-width:65ch">Özbar Turizm, 2007 yılında Özbar Turizm Gıda Taşımacılık İnşaat Sanayi ve Ticaret Ltd. Şti. unvanıyla kuruldu. Deneyimli sürücülerimiz ve düzenli bakımlı araçlarımızla güvenli, dakik ve konforlu ulaşım sunuyoruz. Pertek Kalesi Travel bir Özbar Turizm kuruluşudur.</p>
+<h2 style="margin-top:32px">Rezervasyon nasıl işler?</h2>
+<ol><li>Formu doldurup WhatsApp’ta “gönder”e basın.</li><li>Uygunluğu kontrol edip fiyat teklifiyle size dönelim.</li><li>Onayınızla rezervasyonunuz kesinleşsin.</li></ol>
+</section>
+
+<section>
+<h2>Sık sorulanlar</h2>
+<details><summary>Formu gönderince yerim kesinleşir mi?</summary><p>Hayır. Bu bir taleptir; rezervasyon, sizinle görüşüp onay verdiğimizde kesinleşir.</p></details>
+<details><summary>Fiyat nasıl belirlenir?</summary><p>Güzergâh, tarih, kişi sayısı ve araç tipine göre teklif verilir.</p></details>
+<details><summary>Kurumsal servis anlaşması yapıyor musunuz?</summary><p>Evet, personel ve öğrenci servisi için bizi arayın.</p></details>
+</section>
+
+<footer id="iletisim">
+<h2>İletişim</h2>
+<p>Rezervasyon: <a href="tel:+905549946321">0554 994 63 21</a><br>Ofis: <a href="tel:+902325076262">0232 507 62 62</a><br>E-posta: <a href="mailto:tollanlar@hotmail.com">tollanlar@hotmail.com</a><br>İnönü Mah. 759 Sok. No:7 Bornova / İzmir</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=İnönü+Mahallesi+759+Sokak+No+7+Bornova+İzmir" target="_blank" rel="noopener">Yol tarifi al</a> | <a href="https://www.instagram.com/ozbarturizm" target="_blank" rel="noopener">Instagram</a> | <a href="https://www.facebook.com/share/14E8SenPNTB/" target="_blank" rel="noopener">Facebook</a></p>
+<p>© <span id="yil"></span> Özbar Turizm</p>
+</footer>
+
+<div class="bar"><a class="btn" href="tel:+905549946321">Ara</a><a class="btn wa" href="https://wa.me/905549946321?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const d=new Date(), bugun=new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('tarih').min=$('donus').min=bugun;
+$('yil').textContent=d.getFullYear();
+$('tarih').onchange=()=>$('donus').min=$('tarih').value||bugun;
+const arac=()=>{const n=+$('kisi').value;return n<=8?'VIP araç':n<=19?'Minibüs':n<=31?'Midibüs':'Otobüs'};
+const oner=()=>$('oneri').textContent='Önerilen araç: '+arac();
+$('kisi').oninput=oner; oner();
+
+[['Efes ve Şirince','Günübirlik'],['Pamukkale','Günübirlik'],['Çeşme ve Alaçatı','Günübirlik'],['Kapadokya','Konaklamalı'],['Karadeniz','Konaklamalı'],['Balkanlar','Yurt dışı']].forEach(([ad,tur])=>{
+  const b=document.createElement('button');
+  b.className='sign'; b.innerHTML='<strong>'+ad+'</strong>'+tur;
+  b.onclick=()=>{$('nereye').value=ad;$('hizmet').value=tur==='Yurt dışı'?'Yurt dışı tur':'Yurt içi tur';$('rezervasyon').scrollIntoView()};
+  $('rotalar').append(b);
+});
+
+function mesaj(){
+  const satir=[['Hizmet','hizmet'],['Nereden','nereden'],['Nereye','nereye'],['Tarih','tarih'],['Saat','saat'],['Dönüş','donus'],['Kişi','kisi'],['Ad soyad','ad'],['Telefon','tel'],['Not','not']]
+    .filter(([,id])=>$(id).value)
+    .map(([k,id])=>k+': '+($(id).type==='date'?$(id).value.split('-').reverse().join('.'):$(id).value));
+  return 'Yeni rezervasyon talebi\n'+satir.join('\n')+'\nÖnerilen araç: '+arac();
+}
+function goster(url,metin){
+  const a=document.createElement('a');
+  a.href=url; a.target='_blank'; a.textContent='Açılmadıysa buraya dokunun.';
+  $('sonuc').replaceChildren(metin+' ',a);
+}
+$('f').onsubmit=e=>{
+  e.preventDefault();
+  const url='https://wa.me/905549946321?text='+encodeURIComponent(mesaj());
+  window.open(url,'_blank');
+  goster(url,'Talebin iletilmesi için WhatsApp’ta gönder tuşuna basın.');
+};
+$('mail').onclick=()=>{
+  if(!$('f').reportValidity())return;
+  const url='mailto:tollanlar@hotmail.com?subject='+encodeURIComponent('Rezervasyon talebi')+'&body='+encodeURIComponent(mesaj());
+  location.href=url;
+  goster(url,'E-postayı gönderdiğinizde talebiniz iletilir.');
+};
+</script>
+</body>
+</html>
